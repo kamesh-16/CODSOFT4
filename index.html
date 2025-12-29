@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <h1>Job Portal</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#jobs">Job Listings</a></li>
+            <li><a href="#login">Login/Register</a></li>
+            <li><a href="#dashboard">Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Page -->
+    <section id="home" class="section">
+        <h2>Welcome to the Job Portal!</h2>
+        <p>Find your dream job or post your job openings easily.</p>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search jobs...">
+            <button onclick="searchJobs()" class="btn">Search</button>
+        </div>
+        <h3>Featured Jobs</h3>
+        <div id="featuredJobs" class="job-list">
+            <!-- Featured jobs will appear here -->
+        </div>
+    </section>
+
+    <!-- Job Listings Page -->
+    <section id="jobs" class="section">
+        <h2>Job Listings</h2>
+        <div id="jobList" class="job-list">
+            <!-- Job items will appear here -->
+        </div>
+    </section>
+
+    <!-- Job Detail Page -->
+    <section id="jobDetail" class="section" style="display:none;">
+        <h2 id="jobTitle"></h2>
+        <p><strong>Company:</strong> <span id="jobCompany"></span></p>
+        <p><strong>Location:</strong> <span id="jobLocation"></span></p>
+        <p><strong>Salary:</strong> <span id="jobSalary"></span></p>
+        <p><strong>Description:</strong></p>
+        <p id="jobDescription"></p>
+        <button onclick="applyJob()" class="btn">Apply Now</button>
+        <button onclick="backToJobs()" class="btn">Back to Listings</button>
+    </section>
+
+    <!-- Job Application Form -->
+    <section id="jobApplication" class="section" style="display:none;">
+        <h2>Job Application</h2>
+        <form id="applicationForm">
+            <label>Full Name:</label>
+            <input type="text" placeholder="Your Name" required>
+            <label>Email:</label>
+            <input type="email" placeholder="Your Email" required>
+            <label>Resume:</label>
+            <input type="file" required>
+            <button type="submit" class="btn">Submit Application</button>
+        </form>
+    </section>
+
+    <!-- Login/Register -->
+    <section id="login" class="section">
+        <h2>Login / Register</h2>
+        <form id="authForm">
+            <label>Email:</label>
+            <input type="email" placeholder="Enter email" required>
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password" required>
+            <button type="submit" class="btn">Login / Register</button>
+        </form>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="section" style="display:none;">
+        <h2>Dashboard</h2>
+        <div id="dashboardContent">
+            <p>Welcome! Manage your profile or post jobs here.</p>
+            <button onclick="logout()" class="btn">Logout</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
